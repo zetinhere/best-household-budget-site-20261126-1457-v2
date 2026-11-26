@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Jars — Every dollar in its own jar</title>
+<meta name="description" content="Pocket Jars is a household budget site built on the jar method: payday fills one jar per job — rent, groceries, fun, savings — and you spend only from the jar it belongs to. For the Okafor household, November 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='8' width='20' height='22' rx='5' fill='%23C4552D'/%3E%3Crect x='6' y='8' width='20' height='14' rx='5' fill='%23E8A33D'/%3E%3Crect x='10' y='3' width='12' height='6' rx='3' fill='%233A2E2A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#/">
+      <span class="brand-jars" aria-hidden="true">
+        <svg viewBox="0 0 96 40" width="96" height="40"><g><rect x="2" y="10" width="26" height="28" rx="6" fill="#C4552D"/><rect x="2" y="10" width="26" height="20" rx="6" fill="#E8A33D"/><rect x="6" y="4" width="18" height="7" rx="3" fill="#3A2E2A"/></g><g><rect x="35" y="14" width="26" height="24" rx="6" fill="#4E7A5A"/><rect x="35" y="14" width="26" height="14" rx="6" fill="#7FB069"/><rect x="39" y="8" width="18" height="7" rx="3" fill="#3A2E2A"/></g><g><rect x="68" y="6" width="26" height="32" rx="6" fill="#2F5D7C"/><rect x="68" y="6" width="26" height="24" rx="6" fill="#6FA8C9"/><rect x="72" y="0" width="18" height="7" rx="3" fill="#3A2E2A"/></g></svg>
+      </span>
+      <span class="brand-text"><span class="brand-name">Pocket Jars</span><span class="brand-tag">Every dollar in its own jar</span></span>
+    </a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/" data-route="">My Jars</a>
+      <a href="#/payday" data-route="payday">Payday</a>
+      <a href="#/spend" data-route="spend">Spend Log</a>
+      <a href="#/move" data-route="move">Move Money</a>
+      <a href="#/review" data-route="review">Month Review</a>
+      <a href="#/guide" data-route="guide">How Jars Work</a>
+    </nav>
+    <div class="household-chip">
+      <span class="chip-label">Household</span>
+      <strong>The Okafor Family</strong>
+      <span class="chip-month">November 2026 · Payday 1 Nov</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="wrap pagefoot">
+  <p><strong>Pocket Jars</strong> — one jar per job, and a jar never spends what another jar holds. Your jars live in this browser only (localStorage); nothing is sent anywhere. Example household: Maya &amp; Tom Okafor, two kids, one cat.</p>
+  <p class="foot-links"><a href="#/">My Jars</a> · <a href="#/payday">Payday</a> · <a href="#/spend">Spend Log</a> · <a href="#/move">Move Money</a> · <a href="#/review">Month Review</a> · <a href="#/guide">How Jars Work</a></p>
+  <p><button class="linklike" id="resetDemo" type="button">Reset to the example household</button> <span class="foot-note">All figures are the Okafor family's November 2026 example.</span></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="jars.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
